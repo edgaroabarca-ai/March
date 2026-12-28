@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MARCH Táctico</string>
+    <string name="nav_protocol">Protocolo</string>
+    <string name="nav_simulator">Simulador</string>
+    <string name="nav_tools">Campo</string>
+    <string name="nav_history">Historial</string>
+    <string name="cd_hero_banner">Banner táctico médico MARCH</string>
+    <string name="cd_sim_banner">Entorno táctico urbano nocturno</string>
+    <string name="cd_field_kit">Botiquín táctico individual IFAK</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_toggle_theme">Cambiar modo claro u oscuro</string>
+    <string name="cd_body_diagram">Diagrama anatómico táctico interactivo</string>
+    <string name="disclaimer_title">Aviso de uso educativo y entrenamiento</string>
+    <string name="disclaimer_body">Esta aplicación es una herramienta de referencia táctica y simulación educativa basada en las guías TECC/TCCC. No sustituye la formación médica certificada, la dirección médica local ni los protocolos operativos de su unidad policial.</string>
+</resources>

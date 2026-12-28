@@ -1,0 +1,6 @@
+{
+  "name": "MARCH Táctico",
+  "description": "Guía interactiva y simulador de trauma táctico policial bajo el protocolo MARCH (TECC/TCCC) con generador de casos y herramientas de campo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
